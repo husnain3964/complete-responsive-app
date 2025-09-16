@@ -3,7 +3,7 @@ import "./about.css";
 import theme from "../../assets/theme_pattern.svg";
 function About() {
   return (
-    <div className="about">
+    <div id="about"  className="about">
       <div className="about-title">
         <h1>aboutme </h1>
         <img src={theme} alt="" />

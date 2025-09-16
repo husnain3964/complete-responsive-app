@@ -10,6 +10,7 @@
     position: relative;
 }
 
+
 .mywork-title h1{
     padding: 0px 30px;
     font-size: 80px;
@@ -25,6 +26,10 @@
     display: grid;
     grid-template-columns: 1fr 1fr  1fr;
     gap: 40px;
+}
+.mywork-container  a{
+  text-decoration: none;
+  color: white  ;
 }
 .mywork-container img{
     box-sizing: border-box;

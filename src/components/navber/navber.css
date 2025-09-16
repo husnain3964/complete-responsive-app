@@ -6,6 +6,11 @@
     font-family: "outfit";
 
 }
+.anchor-link{
+font-style: none;
+text-decoration: none;
+color: white;
+}
 
 .img{
     width: 100px;
@@ -36,71 +41,63 @@
     transform: scale(1.05);
 }
 
-
-
-
-/*  */
-
-/* Tablet screens (max-width: 1024px) */
-@media (max-width: 1024px) {
-  .navber {
-    margin: 15px 40px;
-  }
-
-  .nav-menu {
-    gap: 30px;
-    font-size: 18px;
-  }
-
-  .nav-connect {
-    padding: 12px 25px;
-    font-size: 18px;
-  }
+.nav-menu li{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.nav-menu li  img{
+  display: flex;
+  margin: auto;
+}
+.nav-mob-close{
+display: none;
+}
+.nav-mob-open{
+  display: none;
 }
 
-/* Mobile screens (max-width: 768px) */
-@media (max-width: 768px) {
-  .navber {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin: 15px;
-    gap: 20px;
-    text-align: center;
-  }
-
-  .img {
-    width: 80px;
-  }
-
-  .nav-menu {
-    flex-direction: row;
-    flex-wrap: wrap;   /* row hi rahega, wrap allow hoga */
-    justify-content: center;
-    gap: 20px;
-    font-size: 16px;
-  }
-
-  .nav-connect {
-    font-size: 16px;
-    padding: 10px 20px;
-  }
+@media (max-width:768px) {
+  
+.navber{
+  margin: 20px 50px;
+}
+.nav-connect{
+  display: none;
+}
+.nav-mob-open{
+  display: block; 
+  position: fixed;
+  right: 30px;
 }
 
-/* Small Mobile screens (max-width: 480px) */
-@media (max-width: 480px) {
-  .navber {
-    gap: 15px;
-    margin: 10px;
-  }
+.nav-mob-close{
+  display: block;
+  position: relative;
+  top: 30px;
+  left: 290px;
+  width: 30px;
 
-  .nav-menu {
-    gap: 15px;
-    font-size: 14px;
-  }
+}
+.nav-menu{
+  position:fixed;
+  flex-direction: column;
+  align-items: start;
+ 
+  top: 0;
+  gap: 30px;
+ background-color: #1f0016;  
+ width: 350px;
+ height: 100%;
+  z-index: 2;
+  transition: right 0.5s;
+  right: -350px;
+}
+.nav-menu li {
+  font-size: 25px;
+  padding-left: 100px;
+  flex-direction: row;
+  gap: 20px;
+}
 
-  .nav-connect {
-    font-size: 14px;
-    padding: 8px 16px;
-  }
 }

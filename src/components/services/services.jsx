@@ -4,7 +4,7 @@ import thme from "../../assets/theme_pattern.svg"
 import services_data from '../../assets/services_data.js'
 function Services() {
   return (
-   <div className="services">
+   <div id='services'  className="services">
     <div className="services-title">
         <h1>my services</h1>
         <img src={thme} alt="" />

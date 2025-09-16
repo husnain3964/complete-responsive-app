@@ -9,8 +9,8 @@ function Footer() {
         <div className="footer-top-left">
           <img width={"100px"}   src={footerLogo} alt="" />
           <p>
-            I'm a frontend developer from , USA with years of experince in
-            companies like microsoft{" "}
+            I'm a MERN stack developer from , SMIT with year of training experince
+            
           </p>
         </div>
         <div className="footer-top-right">

@@ -5,8 +5,32 @@ import mailIcon from "../../assets/mail_icon.svg";
 // import locationIcon from "../../assets/location_icon.svg";
 import callIcon from "../../assets/call_icon.svg";
 function Contact() {
+ const onSubmit = async (event) => {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+
+    formData.append("access_key", "ccd535a3-7b09-4ab2-9aab-8118274cdeff");
+
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
+
+    const res = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: json
+    }).then((res) => res.json());
+
+    if (res.success) {
+      console.log("Success", res);
+      alert(res.message)
+    }
+  };
+
   return (
-    <div className="contact">
+    <div id="contact"  className="contact">
       <div className="contact-title">
         <h1>Get in touch</h1>
         <img src={theme} alt="" />
@@ -30,14 +54,14 @@ function Contact() {
             </div>
           </div>
         </div>
-        <form action="" className="contact-right">
+        <form onSubmit={onSubmit} className="contact-right">
           <label htmlFor="">Your name</label>
           <input type="text"  name="name" placeholder="Put your name" />
           <label htmlFor="">your email</label>
           <input type="email"  name="email" placeholder="Put your email" />
           <label htmlFor="">writ your message</label>
           <textarea type="text" name="message"  rows='8' placeholder="write your message" />
-          <button  type="submit" className="contact-submit">submit</button>
+          <button     type="submit" className="contact-submit">submit</button>
         </form>
       </div>
     </div>

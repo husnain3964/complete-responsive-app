@@ -1,10 +1,11 @@
 import React from "react";
 import "./hero.css";
 import hp from "../../assets/hp.jpeg";
-
+import AnchorLink from "react-anchor-link-smooth-scroll";
+import resume from "../../assets/resume/oldResume.pdf"
 function Hero() {
   return (
-    <div   className="hero" >
+    <div  id="home"  className="hero" >
       <img className="h" src={hp} alt="" />
       <h1>  <span>  I'm Husnain </span> , Mern stack developer </h1>
       <p>
@@ -13,8 +14,8 @@ function Hero() {
         solutions
       </p>
       <div className="hero-action">
-        <div className="hero-connect"> Connect with me </div>
-        <div className="hero-resume"> my resume </div>
+        <div className="hero-connect">    <AnchorLink className="anchor-link" offset={50} href="#contact">   connect with me  </AnchorLink> </div>
+        <div className="hero-resume"><a href={resume} target="blank" > my resume </a> </div>
       </div>
     </div>
   );
